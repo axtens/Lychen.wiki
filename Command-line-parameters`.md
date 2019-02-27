@@ -1,6 +1,6 @@
-/DEBUG[:"<symbol>"]
+/DEBUG[:"symbol"]
 
-/V8DEBUG[:"<symbol>"]
+/V8DEBUG[:"symbol"]
 
-/REPL[:"<filename>"]
+/REPL[:"filename"]
 
